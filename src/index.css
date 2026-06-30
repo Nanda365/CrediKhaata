@@ -1,0 +1,36 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap");
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    @apply border-line;
+  }
+  html {
+    @apply bg-app antialiased;
+  }
+  body {
+    @apply m-0 min-w-[320px] bg-app font-sans text-ink transition-colors duration-300 dark:bg-night dark:text-white;
+  }
+  button,
+  input,
+  select {
+    font: inherit;
+  }
+}
+@layer utilities {
+  .page-enter {
+    animation: page-in 0.25s ease-out both;
+  }
+}
+@keyframes page-in {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
